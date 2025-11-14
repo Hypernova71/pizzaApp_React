@@ -1,0 +1,140 @@
+.products{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    row-gap: 35px;
+    column-gap: 35px;
+}
+.product__card {
+    width: 280px;
+    height: 459px;
+}
+.product__card__img{
+    text-align: center;
+}
+.product__card__title{
+    text-align: center;
+    font-size:18px;
+    font-weight: 800;
+    margin: 0;
+    margin-bottom: 22px;
+    margin-top: 11px;
+}
+
+.product__card__param {
+    background-color: #F3F3F3;
+    padding:7px 6px;
+    border-radius: 10px;
+}
+
+.param__type {
+    display: flex;
+    align-items: center;
+    margin-bottom: 7px;
+}
+
+.param__type__item {
+    width: 100%;
+    height: 32px;
+    color: #2C2C2C;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.param__type__item.active {
+    background-color: #fff;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .04);
+    border-radius: 5px;
+}
+
+.param__size {
+    display: flex;
+    align-items: center;
+}
+
+.param__size__item {
+    width: 100%;
+    height: 32px;
+    color: #2C2C2C;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 1.5%;
+    cursor: pointer;
+}
+
+.param__size__item.active {
+    background-color: #fff;
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, .04);
+    border-radius: 5px;
+}
+.product__card__bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 17px;
+}
+.product__card__price{
+    font-size:22px;
+    font-weight: 700;
+    letter-spacing: 1.5%;
+}
+.card__button{
+    width:132px;
+    height:40px;
+    border-radius: 30px;
+    background-color: #fff;
+    border:1px solid #EB5A1E;
+    color:#EB5A1E;
+    font-size:16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.card__button__plus{
+    margin-right: 7px;
+}
+.card__button:hover{
+    background-color: #FE5F1E;
+    color:#fff;
+}
+.my__icon{
+    margin-right: 7px;
+    transition: .3s;
+}
+.card__button:hover .my__icon path{
+    fill:#fff;
+}
+.card__button.active{
+    width:155px;
+}
+.count__product{
+    width:0;
+    height:0;
+    opacity: 0;
+    transition: .5s;
+}
+.count__product.active{
+    width:22px;
+    height:22px;
+    background-color: #FE5F1E;
+    color:#fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size:13px;
+    font-weight: 700;
+    opacity: 1;
+}

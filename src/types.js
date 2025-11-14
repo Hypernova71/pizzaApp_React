@@ -1,0 +1,4 @@
+export const RENDER_PIZZAS = 'RENDER_PIZZAS';
+export const ADD_TO_CART = 'ADD_TO_CART';
+export const DELETE_PRODUCT = 'DELETE_PRODUCT'
+export const REMOVE_ALL_PRODUCTS = 'REMOVE_ALL_PRODUCTS'

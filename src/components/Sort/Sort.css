@@ -1,0 +1,50 @@
+.sort{
+    position: relative;
+}
+.sort__option {
+    width: 132px;
+    height: auto;
+    padding: 13px 0;
+    border-radius: 10px;
+    background-color: #fff;
+    position: absolute;
+    right:0;
+    z-index: 1;
+ 
+}
+.sort__option.active{
+    opacity: 1;
+    z-index: 1;
+}
+.sort__selected__element {
+    color: #2c2c2c;
+    font-size:14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.sort__selected__element span{
+    color:#fe5f1e;
+    font-weight: 400;
+    font-size:14px;
+    display: block;
+    margin-left: 8px;
+    border-bottom: 1px dashed #fe5f1e;
+
+}
+.sort__item {
+    padding: 13px 0;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    color:#000;
+    font-size:14px;
+    cursor: pointer;
+}
+
+.sort__item:hover {
+    background-color: rgba(254, 95, 30, .05);
+    font-weight: 700;
+    color:#FE5F1E;
+}
